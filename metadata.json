@@ -1,0 +1,6 @@
+{
+  "name": "Personal Expense Insights",
+  "description": "Personal expense tracking, data cleaning, exploratory analysis, time-series forecasting, and rule-based budget advisory workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
